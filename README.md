@@ -1,6 +1,8 @@
 # Phaistos Disc
 
-An independent, reproducible attempt to recover linguistic structure from the two faces of the Bronze Age Phaistos Disc and test possible phonetic readings.
+**[Translation attempt and English guide to all 61 groups](TRANSLATION.md)** · [Side A](TRANSLATION.md#side-a) · [Side B](TRANSLATION.md#side-b)
+
+The guide shows what the pictures depict, where phrases repeat, and how much of the inscription the two speculative Greek readings can explain. The Python experiments below test these readings against both faces of the Bronze Age Phaistos Disc.
 
 ## Current findings
 

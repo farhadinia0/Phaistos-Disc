@@ -1,5 +1,7 @@
 # Independent decipherment attempt
 
+**[Read the complete inscription with English notes and tentative readings](../TRANSLATION.md)**
+
 The Phaistos Disc permits a partial reconstruction of its structure. Sign 02 behaves like an opening element, the pair 02–12 introduces several different sign sequences, and 12 and 35 occur in a shared ending position. Face A contains a passage built around a repeated closing group. These features give us a testable starting point for investigating the writing system.
 
 A phonetic experiment with two Greek cribs produces a possible eight-sign mapping. An alternative test with a recalled Linear A formula fails to reproduce that formula. Neither experiment establishes the language or the meaning of the inscription.
@@ -116,7 +118,7 @@ The repeated closing group at A16, A19 and A22 invites a different experiment. S
 
 This assigns 02 to `po`, 12 to `ti`, 31 to `ni`, and 26 to `ja`. Twenty-one groups, representing nineteen distinct forms, have the appropriate four-distinct-sign shape. The repetition of the closing group motivated the choice of placement.
 
-A second recalled name, `po-se-da-o-ne` (to Poseidon in conventional Mycenaean Greek notation), has twelve shape-compatible placements without the first anchor. With the four values fixed, exactly one candidate remains, B28.
+A second recalled name, `po-se-da-o-ne` (to Poseidon in conventional Mycenaean Greek notation), has eleven shape-compatible placements without the first anchor. With the four values fixed, exactly one candidate remains, B28. Any proposed five-syllable word beginning with `po` and continuing with four distinct, previously unused syllables would select that same group.
 
 | Group | Signs | Hypothesized reading |
 |---|---|---|
