@@ -1,6 +1,6 @@
 # Phaistos Disc
 
-**[Translation attempt and English guide to all 61 groups](TRANSLATION.md)** · [Side A](TRANSLATION.md#side-a) · [Side B](TRANSLATION.md#side-b)
+**[An imagined prayer in modern English](TRANSLATION.md#an-imagined-prayer-in-modern-english)** · [Guide to all 61 groups](TRANSLATION.md) · [Side A](TRANSLATION.md#side-a) · [Side B](TRANSLATION.md#side-b)
 
 The guide shows what the pictures depict, where phrases repeat, and how much of the inscription the two speculative Greek readings can explain. The Python experiments below test these readings against both faces of the Bronze Age Phaistos Disc.
 
@@ -40,3 +40,7 @@ The default experiment uses 20,000 randomizations per test and the seed 20261221
 | [results/analysis.json](results/analysis.json) | Complete machine-readable results, including the conditional readings of both faces |
 
 The investigation uses the [raw numerical transcription of the ancient inscription](https://en.wikipedia.org/wiki/Phaistos_Disc#Numerical). The phonetic hypotheses are based on recalled Aegean writing conventions and were tested independently.
+
+## License
+
+The original code and writing in this repository are available under the [MIT License](LICENSE). The [data notes](data/README.md) identify the source of the inscription and explain the transcription conventions.

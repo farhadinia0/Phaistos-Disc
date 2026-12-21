@@ -4,6 +4,18 @@
 
 [Side A](#side-a) · [Side B](#side-b) · [Four pairs of endings](#four-pairs-of-endings) · [How to test the guesses](#how-to-test-the-guesses)
 
+## An imagined prayer in modern English
+
+One possible interpretation is a ceremonial chant. Imagine a leader voicing each request and a gathering answering “O Lady.”
+
+> Hear our voices, O Lady.<br>
+> Receive our offerings, O Lady.<br>
+> Hear our voices, O Lady.
+>
+> Remember us and grant us your protection.
+
+The first three lines follow the pattern of repeated signs at A14–A22. “O Lady” draws on the tentative title discussed below. The offerings and the closing plea for protection are poetic inventions. The words of the inscription remain undeciphered.
+
 ## What might it say?
 
 The clearest passage falls into three lines if we take the repeated four-sign group as a line ending. The first and third lines have the same signs and strokes. The middle line uses a different opening pair of groups and returns to the same ending.
