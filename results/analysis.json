@@ -1,0 +1,1811 @@
+{
+  "parameters": {
+    "corpus": "data/disc.tsv",
+    "corpus_sha256_normalized_newlines": "00311cfcab76f4bf45a50a4f75a28de0ac54ea4f2ec64d48baaf26ecb935b0f6",
+    "random_seed": 20261221,
+    "draws_per_test": 20000
+  },
+  "structure": {
+    "census": {
+      "all": {
+        "groups": 61,
+        "positions": 242,
+        "identified_signs": 241,
+        "distinct_signs": 45,
+        "oblique_strokes": 18,
+        "distinct_group_forms": 53,
+        "group_lengths": {
+          "2": 6,
+          "3": 16,
+          "4": 21,
+          "5": 13,
+          "6": 2,
+          "7": 3
+        }
+      },
+      "faces": {
+        "A": {
+          "groups": 31,
+          "positions": 123,
+          "identified_signs": 122,
+          "distinct_signs": 35,
+          "oblique_strokes": 10,
+          "distinct_group_forms": 25,
+          "group_lengths": {
+            "2": 5,
+            "3": 9,
+            "4": 7,
+            "5": 5,
+            "6": 2,
+            "7": 3
+          }
+        },
+        "B": {
+          "groups": 30,
+          "positions": 119,
+          "identified_signs": 119,
+          "distinct_signs": 34,
+          "oblique_strokes": 8,
+          "distinct_group_forms": 29,
+          "group_lengths": {
+            "2": 1,
+            "3": 7,
+            "4": 14,
+            "5": 8
+          }
+        }
+      },
+      "damage": [
+        "A8"
+      ]
+    },
+    "signs": [
+      {
+        "sign": 1,
+        "name": "PEDESTRIAN",
+        "total": 11,
+        "initial": 1,
+        "final": 7,
+        "by_face": {
+          "A": 6,
+          "B": 5
+        }
+      },
+      {
+        "sign": 2,
+        "name": "PLUMED HEAD",
+        "total": 19,
+        "initial": 19,
+        "final": 0,
+        "by_face": {
+          "A": 14,
+          "B": 5
+        }
+      },
+      {
+        "sign": 3,
+        "name": "TATTOOED HEAD",
+        "total": 2,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 0
+        }
+      },
+      {
+        "sign": 4,
+        "name": "CAPTIVE",
+        "total": 1,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 1,
+          "B": 0
+        }
+      },
+      {
+        "sign": 5,
+        "name": "CHILD",
+        "total": 1,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 0,
+          "B": 1
+        }
+      },
+      {
+        "sign": 6,
+        "name": "WOMAN",
+        "total": 4,
+        "initial": 2,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 2
+        }
+      },
+      {
+        "sign": 7,
+        "name": "HELMET",
+        "total": 18,
+        "initial": 4,
+        "final": 8,
+        "by_face": {
+          "A": 3,
+          "B": 15
+        }
+      },
+      {
+        "sign": 8,
+        "name": "GAUNTLET",
+        "total": 5,
+        "initial": 0,
+        "final": 4,
+        "by_face": {
+          "A": 1,
+          "B": 4
+        }
+      },
+      {
+        "sign": 9,
+        "name": "TIARA",
+        "total": 2,
+        "initial": 1,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 2
+        }
+      },
+      {
+        "sign": 10,
+        "name": "ARROW",
+        "total": 4,
+        "initial": 2,
+        "final": 0,
+        "by_face": {
+          "A": 4,
+          "B": 0
+        }
+      },
+      {
+        "sign": 11,
+        "name": "BOW",
+        "total": 1,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 1,
+          "B": 0
+        }
+      },
+      {
+        "sign": 12,
+        "name": "SHIELD",
+        "total": 17,
+        "initial": 0,
+        "final": 4,
+        "by_face": {
+          "A": 15,
+          "B": 2
+        }
+      },
+      {
+        "sign": 13,
+        "name": "CLUB",
+        "total": 6,
+        "initial": 2,
+        "final": 1,
+        "by_face": {
+          "A": 3,
+          "B": 3
+        }
+      },
+      {
+        "sign": 14,
+        "name": "MANACLES",
+        "total": 2,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 1,
+          "B": 1
+        }
+      },
+      {
+        "sign": 15,
+        "name": "MATTOCK",
+        "total": 1,
+        "initial": 1,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 1
+        }
+      },
+      {
+        "sign": 16,
+        "name": "SAW",
+        "total": 2,
+        "initial": 2,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 2
+        }
+      },
+      {
+        "sign": 17,
+        "name": "LID",
+        "total": 1,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 1,
+          "B": 0
+        }
+      },
+      {
+        "sign": 18,
+        "name": "BOOMERANG",
+        "total": 12,
+        "initial": 0,
+        "final": 5,
+        "by_face": {
+          "A": 6,
+          "B": 6
+        }
+      },
+      {
+        "sign": 19,
+        "name": "CARPENTRY PLANE",
+        "total": 3,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 3,
+          "B": 0
+        }
+      },
+      {
+        "sign": 20,
+        "name": "DOLIUM",
+        "total": 2,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 2
+        }
+      },
+      {
+        "sign": 21,
+        "name": "COMB",
+        "total": 2,
+        "initial": 0,
+        "final": 2,
+        "by_face": {
+          "A": 2,
+          "B": 0
+        }
+      },
+      {
+        "sign": 22,
+        "name": "SLING",
+        "total": 5,
+        "initial": 4,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 5
+        }
+      },
+      {
+        "sign": 23,
+        "name": "COLUMN",
+        "total": 11,
+        "initial": 1,
+        "final": 1,
+        "by_face": {
+          "A": 5,
+          "B": 6
+        }
+      },
+      {
+        "sign": 24,
+        "name": "BEEHIVE",
+        "total": 6,
+        "initial": 1,
+        "final": 1,
+        "by_face": {
+          "A": 1,
+          "B": 5
+        }
+      },
+      {
+        "sign": 25,
+        "name": "SHIP",
+        "total": 7,
+        "initial": 0,
+        "final": 3,
+        "by_face": {
+          "A": 2,
+          "B": 5
+        }
+      },
+      {
+        "sign": 26,
+        "name": "HORN",
+        "total": 6,
+        "initial": 0,
+        "final": 3,
+        "by_face": {
+          "A": 5,
+          "B": 1
+        }
+      },
+      {
+        "sign": 27,
+        "name": "HIDE",
+        "total": 15,
+        "initial": 5,
+        "final": 2,
+        "by_face": {
+          "A": 10,
+          "B": 5
+        }
+      },
+      {
+        "sign": 28,
+        "name": "BULLS LEG",
+        "total": 2,
+        "initial": 2,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 0
+        }
+      },
+      {
+        "sign": 29,
+        "name": "CAT",
+        "total": 11,
+        "initial": 8,
+        "final": 0,
+        "by_face": {
+          "A": 3,
+          "B": 8
+        }
+      },
+      {
+        "sign": 30,
+        "name": "RAM",
+        "total": 1,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 1
+        }
+      },
+      {
+        "sign": 31,
+        "name": "EAGLE",
+        "total": 5,
+        "initial": 2,
+        "final": 0,
+        "by_face": {
+          "A": 5,
+          "B": 0
+        }
+      },
+      {
+        "sign": 32,
+        "name": "DOVE",
+        "total": 3,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 1
+        }
+      },
+      {
+        "sign": 33,
+        "name": "TUNNY",
+        "total": 6,
+        "initial": 2,
+        "final": 3,
+        "by_face": {
+          "A": 2,
+          "B": 4
+        }
+      },
+      {
+        "sign": 34,
+        "name": "BEE",
+        "total": 3,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 1,
+          "B": 2
+        }
+      },
+      {
+        "sign": 35,
+        "name": "PLANE TREE",
+        "total": 11,
+        "initial": 0,
+        "final": 7,
+        "by_face": {
+          "A": 5,
+          "B": 6
+        }
+      },
+      {
+        "sign": 36,
+        "name": "VINE",
+        "total": 4,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 4
+        }
+      },
+      {
+        "sign": 37,
+        "name": "PAPYRUS",
+        "total": 4,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 2
+        }
+      },
+      {
+        "sign": 38,
+        "name": "ROSETTE",
+        "total": 4,
+        "initial": 0,
+        "final": 3,
+        "by_face": {
+          "A": 3,
+          "B": 1
+        }
+      },
+      {
+        "sign": 39,
+        "name": "LILY",
+        "total": 4,
+        "initial": 1,
+        "final": 0,
+        "by_face": {
+          "A": 1,
+          "B": 3
+        }
+      },
+      {
+        "sign": 40,
+        "name": "OX BACK",
+        "total": 6,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 3,
+          "B": 3
+        }
+      },
+      {
+        "sign": 41,
+        "name": "FLUTE",
+        "total": 2,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 0
+        }
+      },
+      {
+        "sign": 42,
+        "name": "GRATER",
+        "total": 1,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 0,
+          "B": 1
+        }
+      },
+      {
+        "sign": 43,
+        "name": "STRAINER",
+        "total": 1,
+        "initial": 0,
+        "final": 1,
+        "by_face": {
+          "A": 0,
+          "B": 1
+        }
+      },
+      {
+        "sign": 44,
+        "name": "SMALL AXE",
+        "total": 1,
+        "initial": 0,
+        "final": 0,
+        "by_face": {
+          "A": 1,
+          "B": 0
+        }
+      },
+      {
+        "sign": 45,
+        "name": "WAVY BAND",
+        "total": 6,
+        "initial": 1,
+        "final": 0,
+        "by_face": {
+          "A": 2,
+          "B": 4
+        }
+      }
+    ],
+    "initial_bigrams": [
+      {
+        "signs": "02 12",
+        "occurrences": 13,
+        "distinct_group_forms": 10
+      },
+      {
+        "signs": "29 45",
+        "occurrences": 2,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "27 45",
+        "occurrences": 2,
+        "distinct_group_forms": 2
+      },
+      {
+        "signs": "31 26",
+        "occurrences": 2,
+        "distinct_group_forms": 2
+      },
+      {
+        "signs": "02 27",
+        "occurrences": 2,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "28 01",
+        "occurrences": 2,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "10 03",
+        "occurrences": 2,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "13 01",
+        "occurrences": 2,
+        "distinct_group_forms": 2
+      },
+      {
+        "signs": "22 29",
+        "occurrences": 2,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "24 40",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 29",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "27 44",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "01 41",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "39 11",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "33 23",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "06 18",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "23 19",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "02 37",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "22 25",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "33 24",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "16 23",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "15 07",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "22 37",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "07 24",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "02 26",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "27 25",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 24",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "16 14",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 33",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "06 35",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "02 09",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 36",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 08",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "27 34",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "07 18",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "07 45",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "07 23",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "09 30",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "02 06",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "29 34",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      },
+      {
+        "signs": "45 07",
+        "occurrences": 1,
+        "distinct_group_forms": 1
+      }
+    ],
+    "group_repeats": [
+      {
+        "signs": "02 12 31 26/",
+        "locations": [
+          "A16",
+          "A19",
+          "A22"
+        ]
+      },
+      {
+        "signs": "29 45 07/",
+        "locations": [
+          "A3",
+          "B20"
+        ]
+      },
+      {
+        "signs": "02 27 25 10 23 18",
+        "locations": [
+          "A14",
+          "A20"
+        ]
+      },
+      {
+        "signs": "28 01/",
+        "locations": [
+          "A15",
+          "A21"
+        ]
+      },
+      {
+        "signs": "02 12 27 27 35 37 21",
+        "locations": [
+          "A17",
+          "A29"
+        ]
+      },
+      {
+        "signs": "10 03 38",
+        "locations": [
+          "A28",
+          "A31"
+        ]
+      },
+      {
+        "signs": "22 29 36 07 08/",
+        "locations": [
+          "B21",
+          "B26"
+        ]
+      }
+    ],
+    "repeated_three_group_runs": [
+      {
+        "groups": [
+          "02 27 25 10 23 18",
+          "28 01/",
+          "02 12 31 26/"
+        ],
+        "locations": [
+          [
+            "A14",
+            "A15",
+            "A16"
+          ],
+          [
+            "A20",
+            "A21",
+            "A22"
+          ]
+        ]
+      }
+    ],
+    "longest_repeated_runs": [
+      {
+        "groups": [
+          "02 27 25 10 23 18",
+          "28 01/",
+          "02 12 31 26/"
+        ],
+        "locations": [
+          [
+            "A14",
+            "A15",
+            "A16"
+          ],
+          [
+            "A20",
+            "A21",
+            "A22"
+          ]
+        ]
+      }
+    ],
+    "shared_cores": [
+      {
+        "core": "02 12",
+        "distinct_forms": 9,
+        "forms": [
+          {
+            "signs": "02 12 04 40 33",
+            "locations": [
+              "A5"
+            ]
+          },
+          {
+            "signs": "02 12 13 01",
+            "locations": [
+              "A26"
+            ]
+          },
+          {
+            "signs": "02 12 13 01 18",
+            "locations": [
+              "A1"
+            ]
+          },
+          {
+            "signs": "02 12 22 40 07",
+            "locations": [
+              "B1"
+            ]
+          },
+          {
+            "signs": "02 12 27 14 32 18 27",
+            "locations": [
+              "A23"
+            ]
+          },
+          {
+            "signs": "02 12 27 27 35 37 21",
+            "locations": [
+              "A17",
+              "A29"
+            ]
+          },
+          {
+            "signs": "02 12 31 26",
+            "locations": [
+              "A16",
+              "A19",
+              "A22"
+            ]
+          },
+          {
+            "signs": "02 12 32 23 38",
+            "locations": [
+              "A12"
+            ]
+          },
+          {
+            "signs": "02 12 41 19 35",
+            "locations": [
+              "A10"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "13 01",
+        "distinct_forms": 5,
+        "forms": [
+          {
+            "signs": "02 12 13 01",
+            "locations": [
+              "A26"
+            ]
+          },
+          {
+            "signs": "02 12 13 01 18",
+            "locations": [
+              "A1"
+            ]
+          },
+          {
+            "signs": "13 01",
+            "locations": [
+              "A30"
+            ]
+          },
+          {
+            "signs": "13 01 39 33",
+            "locations": [
+              "B7"
+            ]
+          },
+          {
+            "signs": "15 07 13 01 18",
+            "locations": [
+              "B8"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "45 07",
+        "distinct_forms": 5,
+        "forms": [
+          {
+            "signs": "07 45 07",
+            "locations": [
+              "B24"
+            ]
+          },
+          {
+            "signs": "27 45 07 12",
+            "locations": [
+              "A6"
+            ]
+          },
+          {
+            "signs": "27 45 07 35",
+            "locations": [
+              "B2"
+            ]
+          },
+          {
+            "signs": "29 45 07",
+            "locations": [
+              "A3",
+              "B20"
+            ]
+          },
+          {
+            "signs": "45 07",
+            "locations": [
+              "B30"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "23 18",
+        "distinct_forms": 3,
+        "forms": [
+          {
+            "signs": "02 27 25 10 23 18",
+            "locations": [
+              "A14",
+              "A20"
+            ]
+          },
+          {
+            "signs": "07 23 18 24",
+            "locations": [
+              "B25"
+            ]
+          },
+          {
+            "signs": "16 23 18 43",
+            "locations": [
+              "B6"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "31 26",
+        "distinct_forms": 3,
+        "forms": [
+          {
+            "signs": "02 12 31 26",
+            "locations": [
+              "A16",
+              "A19",
+              "A22"
+            ]
+          },
+          {
+            "signs": "31 26 12",
+            "locations": [
+              "A25"
+            ]
+          },
+          {
+            "signs": "31 26 35",
+            "locations": [
+              "A9"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "02 12 13 01",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "02 12 13 01",
+            "locations": [
+              "A26"
+            ]
+          },
+          {
+            "signs": "02 12 13 01 18",
+            "locations": [
+              "A1"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "29 36 07 08",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "22 29 36 07 08",
+            "locations": [
+              "B21",
+              "B26"
+            ]
+          },
+          {
+            "signs": "29 36 07 08",
+            "locations": [
+              "B18"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "02 12 27",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "02 12 27 14 32 18 27",
+            "locations": [
+              "A23"
+            ]
+          },
+          {
+            "signs": "02 12 27 27 35 37 21",
+            "locations": [
+              "A17",
+              "A29"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "13 01 18",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "02 12 13 01 18",
+            "locations": [
+              "A1"
+            ]
+          },
+          {
+            "signs": "15 07 13 01 18",
+            "locations": [
+              "B8"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "27 45 07",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "27 45 07 12",
+            "locations": [
+              "A6"
+            ]
+          },
+          {
+            "signs": "27 45 07 35",
+            "locations": [
+              "B2"
+            ]
+          }
+        ]
+      },
+      {
+        "core": "34 23 25",
+        "distinct_forms": 2,
+        "forms": [
+          {
+            "signs": "27 34 23 25",
+            "locations": [
+              "B22"
+            ]
+          },
+          {
+            "signs": "29 34 23 25",
+            "locations": [
+              "B29"
+            ]
+          }
+        ]
+      }
+    ],
+    "edge_alternations": {
+      "initial": [],
+      "final": [
+        {
+          "alternative_signs": "12 35",
+          "shared_forms": [
+            {
+              "shared_signs": "27 45 07",
+              "locations": {
+                "12": [
+                  "A6"
+                ],
+                "35": [
+                  "B2"
+                ]
+              }
+            },
+            {
+              "shared_signs": "31 26",
+              "locations": {
+                "12": [
+                  "A25"
+                ],
+                "35": [
+                  "A9"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "opening_marker_profile": {
+      "A": {
+        "02_initial": [
+          "A1",
+          "A5",
+          "A8",
+          "A10",
+          "A12",
+          "A14",
+          "A16",
+          "A17",
+          "A19",
+          "A20",
+          "A22",
+          "A23",
+          "A26",
+          "A29"
+        ],
+        "02_12_initial": [
+          "A1",
+          "A5",
+          "A8",
+          "A10",
+          "A12",
+          "A16",
+          "A17",
+          "A19",
+          "A22",
+          "A23",
+          "A26",
+          "A29"
+        ],
+        "12_final": [
+          "A2",
+          "A6",
+          "A25"
+        ],
+        "12_other": []
+      },
+      "B": {
+        "02_initial": [
+          "B1",
+          "B3",
+          "B11",
+          "B17",
+          "B28"
+        ],
+        "02_12_initial": [
+          "B1"
+        ],
+        "12_final": [
+          "B5"
+        ],
+        "12_other": []
+      }
+    },
+    "position_test": {
+      "distinct_group_forms": 53,
+      "null": "Permute readable signs within each distinct stamped form, leaving damage fixed.",
+      "metrics": {
+        "largest_exclusively_initial_sign_count": {
+          "observed": 15,
+          "null_mean": 1.5548,
+          "null_min": 0,
+          "null_max": 6,
+          "tail": "upper",
+          "as_or_more_extreme": 0,
+          "draws": 20000,
+          "monte_carlo_p": 4.999750012499375e-05
+        },
+        "largest_exclusively_final_sign_count": {
+          "observed": 1,
+          "null_mean": 1.53645,
+          "null_min": 0,
+          "null_max": 6,
+          "tail": "upper",
+          "as_or_more_extreme": 19834,
+          "draws": 20000,
+          "monte_carlo_p": 0.991700414979251
+        },
+        "most_common_initial_bigram_count": {
+          "observed": 10,
+          "null_mean": 2.1738,
+          "null_min": 1,
+          "null_max": 5,
+          "tail": "upper",
+          "as_or_more_extreme": 0,
+          "draws": 20000,
+          "monte_carlo_p": 4.999750012499375e-05
+        }
+      }
+    },
+    "cross_face_test": {
+      "sign": 2,
+      "source_distinct_forms_with_sign": 10,
+      "target_distinct_forms_with_sign": 5,
+      "target_initial_hits": 5,
+      "target_occurrences": 5,
+      "target_groups": [
+        "B1",
+        "B3",
+        "B11",
+        "B17",
+        "B28"
+      ],
+      "target_null_initial_probabilities": [
+        0.2,
+        0.25,
+        0.25,
+        0.25,
+        0.2
+      ],
+      "conditional_tail_probability": 0.0006250000000000001
+    },
+    "sequence_test": {
+      "null": "Permute entire groups independently on each face, preserving strokes.",
+      "matching_trigram_pairs": {
+        "observed": 1,
+        "null_mean": 0.00065,
+        "null_min": 0,
+        "null_max": 1,
+        "tail": "upper",
+        "as_or_more_extreme": 13,
+        "draws": 20000,
+        "monte_carlo_p": 0.0006999650017499125
+      }
+    },
+    "stroke_test": {
+      "null": "Reassign oblique strokes among groups separately on each face.",
+      "comparable_group_pairs": 9,
+      "discordant_pairs": {
+        "observed": 0,
+        "null_mean": 3.969,
+        "null_min": 0,
+        "null_max": 8,
+        "tail": "lower",
+        "as_or_more_extreme": 177,
+        "draws": 20000,
+        "monte_carlo_p": 0.008899555022248887
+      }
+    }
+  },
+  "phonetic_experiments": {
+    "assumptions": [
+      "One sign per syllabic label and an injective substitution.",
+      "Group boundaries are preserved; the oblique stroke has no assigned sound.",
+      "The damaged group is excluded from crib placement.",
+      "The candidate strings are recalled examples, not a reference language corpus."
+    ],
+    "linear_a": {
+      "literal_sequence": [
+        "a-ta-i-*301-wa-ja",
+        "ja-sa-sa-ra-me",
+        "u-na-ka-na-si",
+        "i-pi-na-ma",
+        "si-ru-te"
+      ],
+      "forward_contiguous_matches": [],
+      "reverse_contiguous_matches": [],
+      "anchor_experiment": {
+        "anchor_group": "A14",
+        "anchor_signs": "02 27 25 10 23 18",
+        "crib": "a-ta-i-*301-wa-ja",
+        "mapping": {
+          "02": "a",
+          "10": "*301",
+          "18": "ja",
+          "23": "wa",
+          "25": "i",
+          "27": "ta"
+        },
+        "shape_compatible_groups": [
+          "A14",
+          "A20"
+        ],
+        "shape_compatible_distinct_forms": 1,
+        "same_form_elsewhere": [
+          "A20"
+        ],
+        "assigned_sign_types": 6,
+        "covered_sign_occurrences": 68,
+        "probes_checked_independently": [
+          {
+            "crib": "ja-sa-sa-ra-me",
+            "shape_compatible_groups": [
+              "B13"
+            ],
+            "anchor_compatible_matches": []
+          },
+          {
+            "crib": "u-na-ka-na-si",
+            "shape_compatible_groups": [],
+            "anchor_compatible_matches": []
+          },
+          {
+            "crib": "i-pi-na-ma",
+            "shape_compatible_groups": [
+              "A6",
+              "A11",
+              "A16",
+              "A19",
+              "A22",
+              "A24",
+              "A26",
+              "B2",
+              "B3",
+              "B5",
+              "B6",
+              "B7",
+              "B9",
+              "B10",
+              "B11",
+              "B12",
+              "B17",
+              "B18",
+              "B22",
+              "B25",
+              "B29"
+            ],
+            "anchor_compatible_matches": []
+          },
+          {
+            "crib": "si-ru-te",
+            "shape_compatible_groups": [
+              "A2",
+              "A3",
+              "A7",
+              "A9",
+              "A25",
+              "A27",
+              "A28",
+              "A31",
+              "B4",
+              "B14",
+              "B15",
+              "B19",
+              "B20",
+              "B23"
+            ],
+            "anchor_compatible_matches": [
+              {
+                "group": "A2",
+                "signs": "24 40 12",
+                "new_assignments": {
+                  "12": "te",
+                  "24": "si",
+                  "40": "ru"
+                }
+              },
+              {
+                "group": "A3",
+                "signs": "29 45 07",
+                "new_assignments": {
+                  "07": "te",
+                  "29": "si",
+                  "45": "ru"
+                }
+              },
+              {
+                "group": "A9",
+                "signs": "31 26 35",
+                "new_assignments": {
+                  "26": "ru",
+                  "31": "si",
+                  "35": "te"
+                }
+              },
+              {
+                "group": "A25",
+                "signs": "31 26 12",
+                "new_assignments": {
+                  "12": "te",
+                  "26": "ru",
+                  "31": "si"
+                }
+              },
+              {
+                "group": "B15",
+                "signs": "29 33 01",
+                "new_assignments": {
+                  "01": "te",
+                  "29": "si",
+                  "33": "ru"
+                }
+              },
+              {
+                "group": "B19",
+                "signs": "29 08 13",
+                "new_assignments": {
+                  "08": "ru",
+                  "13": "te",
+                  "29": "si"
+                }
+              },
+              {
+                "group": "B20",
+                "signs": "29 45 07",
+                "new_assignments": {
+                  "07": "te",
+                  "29": "si",
+                  "45": "ru"
+                }
+              }
+            ]
+          },
+          {
+            "crib": "a-sa-sa-ra-me",
+            "shape_compatible_groups": [
+              "B13"
+            ],
+            "anchor_compatible_matches": []
+          }
+        ],
+        "conditional_reading": {
+          "A1": "a-[12]-[13]-[01]-ja/",
+          "A2": "[24]-[40]-[12]",
+          "A3": "[29]-[45]-[07]/",
+          "A4": "[29]-[29]-[34]",
+          "A5": "a-[12]-[04]-[40]-[33]",
+          "A6": "ta-[45]-[07]-[12]",
+          "A7": "ta-[44]-[08]",
+          "A8": "a-[12]-[06]-ja-[??]",
+          "A9": "[31]-[26]-[35]",
+          "A10": "a-[12]-[41]-[19]-[35]",
+          "A11": "[01]-[41]-[40]-[07]",
+          "A12": "a-[12]-[32]-wa-[38]/",
+          "A13": "[39]-[11]",
+          "A14": "a-ta-i-*301-wa-ja",
+          "A15": "[28]-[01]/",
+          "A16": "a-[12]-[31]-[26]/",
+          "A17": "a-[12]-ta-ta-[35]-[37]-[21]",
+          "A18": "[33]-wa",
+          "A19": "a-[12]-[31]-[26]/",
+          "A20": "a-ta-i-*301-wa-ja",
+          "A21": "[28]-[01]/",
+          "A22": "a-[12]-[31]-[26]/",
+          "A23": "a-[12]-ta-[14]-[32]-ja-ta",
+          "A24": "[06]-ja-[17]-[19]/",
+          "A25": "[31]-[26]-[12]",
+          "A26": "a-[12]-[13]-[01]",
+          "A27": "wa-[19]-[35]/",
+          "A28": "*301-[03]-[38]",
+          "A29": "a-[12]-ta-ta-[35]-[37]-[21]",
+          "A30": "[13]-[01]",
+          "A31": "*301-[03]-[38]",
+          "B1": "a-[12]-[22]-[40]-[07]",
+          "B2": "ta-[45]-[07]-[35]",
+          "B3": "a-[37]-wa-[05]/",
+          "B4": "[22]-i-ta",
+          "B5": "[33]-[24]-[20]-[12]",
+          "B6": "[16]-wa-ja-[43]/",
+          "B7": "[13]-[01]-[39]-[33]",
+          "B8": "[15]-[07]-[13]-[01]-ja",
+          "B9": "[22]-[37]-[42]-i",
+          "B10": "[07]-[24]-[40]-[35]",
+          "B11": "a-[26]-[36]-[40]",
+          "B12": "ta-i-[38]-[01]",
+          "B13": "[29]-[24]-[24]-[20]-[35]",
+          "B14": "[16]-[14]-ja",
+          "B15": "[29]-[33]-[01]",
+          "B16": "[06]-[35]-[32]-[39]-[33]",
+          "B17": "a-[09]-ta-[01]",
+          "B18": "[29]-[36]-[07]-[08]/",
+          "B19": "[29]-[08]-[13]",
+          "B20": "[29]-[45]-[07]/",
+          "B21": "[22]-[29]-[36]-[07]-[08]/",
+          "B22": "ta-[34]-wa-i",
+          "B23": "[07]-ja-[35]",
+          "B24": "[07]-[45]-[07]/",
+          "B25": "[07]-wa-ja-[24]",
+          "B26": "[22]-[29]-[36]-[07]-[08]/",
+          "B27": "[09]-[30]-[39]-ja-[07]",
+          "B28": "a-[06]-[35]-wa-[07]",
+          "B29": "[29]-[34]-wa-i",
+          "B30": "[45]-[07]/"
+        }
+      }
+    },
+    "linear_b": {
+      "anchor_experiment": {
+        "anchor_group": "A16",
+        "anchor_signs": "02 12 31 26",
+        "crib": "po-ti-ni-ja",
+        "mapping": {
+          "02": "po",
+          "12": "ti",
+          "26": "ja",
+          "31": "ni"
+        },
+        "shape_compatible_groups": [
+          "A6",
+          "A11",
+          "A16",
+          "A19",
+          "A22",
+          "A24",
+          "A26",
+          "B2",
+          "B3",
+          "B5",
+          "B6",
+          "B7",
+          "B9",
+          "B10",
+          "B11",
+          "B12",
+          "B17",
+          "B18",
+          "B22",
+          "B25",
+          "B29"
+        ],
+        "shape_compatible_distinct_forms": 19,
+        "same_form_elsewhere": [
+          "A19",
+          "A22"
+        ],
+        "assigned_sign_types": 4,
+        "covered_sign_occurrences": 47,
+        "probes_checked_independently": [
+          {
+            "crib": "a-ta-na-po-ti-ni-ja",
+            "shape_compatible_groups": [],
+            "anchor_compatible_matches": []
+          },
+          {
+            "crib": "po-se-da-o-ne",
+            "shape_compatible_groups": [
+              "A1",
+              "A5",
+              "A10",
+              "A12",
+              "B1",
+              "B8",
+              "B16",
+              "B21",
+              "B26",
+              "B27",
+              "B28"
+            ],
+            "anchor_compatible_matches": [
+              {
+                "group": "B28",
+                "signs": "02 06 35 23 07",
+                "new_assignments": {
+                  "06": "se",
+                  "07": "ne",
+                  "23": "o",
+                  "35": "da"
+                }
+              }
+            ]
+          },
+          {
+            "crib": "e-re-u-ti-ja",
+            "shape_compatible_groups": [
+              "A1",
+              "A5",
+              "A10",
+              "A12",
+              "B1",
+              "B8",
+              "B16",
+              "B21",
+              "B26",
+              "B27",
+              "B28"
+            ],
+            "anchor_compatible_matches": []
+          }
+        ],
+        "conditional_reading": {
+          "A1": "po-ti-[13]-[01]-[18]/",
+          "A2": "[24]-[40]-ti",
+          "A3": "[29]-[45]-[07]/",
+          "A4": "[29]-[29]-[34]",
+          "A5": "po-ti-[04]-[40]-[33]",
+          "A6": "[27]-[45]-[07]-ti",
+          "A7": "[27]-[44]-[08]",
+          "A8": "po-ti-[06]-[18]-[??]",
+          "A9": "ni-ja-[35]",
+          "A10": "po-ti-[41]-[19]-[35]",
+          "A11": "[01]-[41]-[40]-[07]",
+          "A12": "po-ti-[32]-[23]-[38]/",
+          "A13": "[39]-[11]",
+          "A14": "po-[27]-[25]-[10]-[23]-[18]",
+          "A15": "[28]-[01]/",
+          "A16": "po-ti-ni-ja/",
+          "A17": "po-ti-[27]-[27]-[35]-[37]-[21]",
+          "A18": "[33]-[23]",
+          "A19": "po-ti-ni-ja/",
+          "A20": "po-[27]-[25]-[10]-[23]-[18]",
+          "A21": "[28]-[01]/",
+          "A22": "po-ti-ni-ja/",
+          "A23": "po-ti-[27]-[14]-[32]-[18]-[27]",
+          "A24": "[06]-[18]-[17]-[19]/",
+          "A25": "ni-ja-ti",
+          "A26": "po-ti-[13]-[01]",
+          "A27": "[23]-[19]-[35]/",
+          "A28": "[10]-[03]-[38]",
+          "A29": "po-ti-[27]-[27]-[35]-[37]-[21]",
+          "A30": "[13]-[01]",
+          "A31": "[10]-[03]-[38]",
+          "B1": "po-ti-[22]-[40]-[07]",
+          "B2": "[27]-[45]-[07]-[35]",
+          "B3": "po-[37]-[23]-[05]/",
+          "B4": "[22]-[25]-[27]",
+          "B5": "[33]-[24]-[20]-ti",
+          "B6": "[16]-[23]-[18]-[43]/",
+          "B7": "[13]-[01]-[39]-[33]",
+          "B8": "[15]-[07]-[13]-[01]-[18]",
+          "B9": "[22]-[37]-[42]-[25]",
+          "B10": "[07]-[24]-[40]-[35]",
+          "B11": "po-ja-[36]-[40]",
+          "B12": "[27]-[25]-[38]-[01]",
+          "B13": "[29]-[24]-[24]-[20]-[35]",
+          "B14": "[16]-[14]-[18]",
+          "B15": "[29]-[33]-[01]",
+          "B16": "[06]-[35]-[32]-[39]-[33]",
+          "B17": "po-[09]-[27]-[01]",
+          "B18": "[29]-[36]-[07]-[08]/",
+          "B19": "[29]-[08]-[13]",
+          "B20": "[29]-[45]-[07]/",
+          "B21": "[22]-[29]-[36]-[07]-[08]/",
+          "B22": "[27]-[34]-[23]-[25]",
+          "B23": "[07]-[18]-[35]",
+          "B24": "[07]-[45]-[07]/",
+          "B25": "[07]-[23]-[18]-[24]",
+          "B26": "[22]-[29]-[36]-[07]-[08]/",
+          "B27": "[09]-[30]-[39]-[18]-[07]",
+          "B28": "po-[06]-[35]-[23]-[07]",
+          "B29": "[29]-[34]-[23]-[25]",
+          "B30": "[45]-[07]/"
+        }
+      },
+      "joint_two_crib_fit": {
+        "anchors": {
+          "A16": "po-ti-ni-ja",
+          "B28": "po-se-da-o-ne"
+        },
+        "mapping": {
+          "02": "po",
+          "06": "se",
+          "07": "ne",
+          "12": "ti",
+          "23": "o",
+          "26": "ja",
+          "31": "ni",
+          "35": "da"
+        },
+        "unfitted_fully_assigned_groups": {
+          "A9": "ni-ja-da",
+          "A25": "ni-ja-ti"
+        },
+        "conditional_reading": {
+          "A1": "po-ti-[13]-[01]-[18]/",
+          "A2": "[24]-[40]-ti",
+          "A3": "[29]-[45]-ne/",
+          "A4": "[29]-[29]-[34]",
+          "A5": "po-ti-[04]-[40]-[33]",
+          "A6": "[27]-[45]-ne-ti",
+          "A7": "[27]-[44]-[08]",
+          "A8": "po-ti-se-[18]-[??]",
+          "A9": "ni-ja-da",
+          "A10": "po-ti-[41]-[19]-da",
+          "A11": "[01]-[41]-[40]-ne",
+          "A12": "po-ti-[32]-o-[38]/",
+          "A13": "[39]-[11]",
+          "A14": "po-[27]-[25]-[10]-o-[18]",
+          "A15": "[28]-[01]/",
+          "A16": "po-ti-ni-ja/",
+          "A17": "po-ti-[27]-[27]-da-[37]-[21]",
+          "A18": "[33]-o",
+          "A19": "po-ti-ni-ja/",
+          "A20": "po-[27]-[25]-[10]-o-[18]",
+          "A21": "[28]-[01]/",
+          "A22": "po-ti-ni-ja/",
+          "A23": "po-ti-[27]-[14]-[32]-[18]-[27]",
+          "A24": "se-[18]-[17]-[19]/",
+          "A25": "ni-ja-ti",
+          "A26": "po-ti-[13]-[01]",
+          "A27": "o-[19]-da/",
+          "A28": "[10]-[03]-[38]",
+          "A29": "po-ti-[27]-[27]-da-[37]-[21]",
+          "A30": "[13]-[01]",
+          "A31": "[10]-[03]-[38]",
+          "B1": "po-ti-[22]-[40]-ne",
+          "B2": "[27]-[45]-ne-da",
+          "B3": "po-[37]-o-[05]/",
+          "B4": "[22]-[25]-[27]",
+          "B5": "[33]-[24]-[20]-ti",
+          "B6": "[16]-o-[18]-[43]/",
+          "B7": "[13]-[01]-[39]-[33]",
+          "B8": "[15]-ne-[13]-[01]-[18]",
+          "B9": "[22]-[37]-[42]-[25]",
+          "B10": "ne-[24]-[40]-da",
+          "B11": "po-ja-[36]-[40]",
+          "B12": "[27]-[25]-[38]-[01]",
+          "B13": "[29]-[24]-[24]-[20]-da",
+          "B14": "[16]-[14]-[18]",
+          "B15": "[29]-[33]-[01]",
+          "B16": "se-da-[32]-[39]-[33]",
+          "B17": "po-[09]-[27]-[01]",
+          "B18": "[29]-[36]-ne-[08]/",
+          "B19": "[29]-[08]-[13]",
+          "B20": "[29]-[45]-ne/",
+          "B21": "[22]-[29]-[36]-ne-[08]/",
+          "B22": "[27]-[34]-o-[25]",
+          "B23": "ne-[18]-da",
+          "B24": "ne-[45]-ne/",
+          "B25": "ne-o-[18]-[24]",
+          "B26": "[22]-[29]-[36]-ne-[08]/",
+          "B27": "[09]-[30]-[39]-[18]-ne",
+          "B28": "po-se-da-o-ne",
+          "B29": "[29]-[34]-o-[25]",
+          "B30": "[45]-ne/"
+        }
+      }
+    }
+  }
+}
